@@ -1,24 +1,88 @@
-# Compiled class file
-*.class
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alberto Felipe | Portfólio</title>
+<link rel="stylesheet" href="style.css">
+</head>
 
-# Log file
-*.log
+<body>
 
-# BlueJ files
-*.ctxt
+<header>
+<h1>Alberto Felipe</h1>
+<p>Criador de Conteúdo • Técnico em Segurança do Trabalho • Desenvolvedor</p>
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#projetos">Projetos</a>
+<a href="#contato">Contato</a>
+</nav>
 
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
+</header>
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+<section id="sobre">
+
+<h2>Sobre Mim</h2>
+
+<p>
+Olá! Meu nome é Alberto Felipe.
+Sou apaixonado por tecnologia, criação de conteúdo e desenvolvimento web.
+Busco criar projetos modernos, intuitivos e que gerem impacto.
+</p>
+
+</section>
+
+<section id="projetos">
+
+<h2>Projetos</h2>
+
+<div class="card">
+
+<h3>Portfólio Profissional</h3>
+
+<p>Site criado utilizando HTML, CSS e JavaScript.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Landing Page</h3>
+
+<p>Página moderna com design responsivo.</p>
+
+</div>
+
+<div class="card">
+
+<h3>Projeto em Desenvolvimento</h3>
+
+<p>Novos projetos serão adicionados em breve.</p>
+
+</div>
+
+</section>
+
+<section id="contato">
+
+<h2>Contato</h2>
+
+<p>Email: seuemail@email.com</p>
+
+<p>Instagram: @felp.sstss</p>
+
+<p>GitHub: github.com/seuusuario</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Alberto Felipe</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
